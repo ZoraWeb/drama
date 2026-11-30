@@ -37,10 +37,10 @@ export function Space() {
             </dl>
           </div>
 
-          <div className="relative aspect-[4/3] overflow-hidden rounded-lg">
+          <div className="relative aspect-[16/9] overflow-hidden rounded-lg">
             <Image
-              src="/images/02-mistnost-pohled-k-oknum.webp"
-              alt="Pohled k oknům hlavní místnosti, denní světlo dopadá na koberec a dřevěnou podlahu"
+              src="/images/02-hlavni-mistnost-tri-zidle.webp"
+              alt="Hlavní místnost se třemi černými židlemi na velkém zeleném koberci"
               fill
               sizes="(min-width: 768px) 50vw, 100vw"
               className="object-cover"
@@ -49,10 +49,10 @@ export function Space() {
         </div>
 
         <div className="mt-16 grid md:grid-cols-2 gap-10 lg:gap-16 items-center">
-          <div className="relative aspect-[4/3] overflow-hidden rounded-lg md:order-1 order-2">
+          <div className="relative aspect-[9/10] overflow-hidden rounded-lg md:order-1 order-2">
             <Image
-              src="/images/04-vyhled-do-zelene.webp"
-              alt="Pohled oknem z hlavní místnosti do zeleně vnitrobloku"
+              src="/images/03-okna-do-zelene.webp"
+              alt="Otevřené okno s mřížemi z hlavní místnosti do zeleně vnitrobloku"
               fill
               sizes="(min-width: 768px) 50vw, 100vw"
               className="object-cover"

@@ -5,11 +5,8 @@ export function Contact() {
   return (
     <section id="kontakt" className="py-24 px-6 bg-card">
       <div className="mx-auto max-w-6xl">
-        <p className="text-sm tracking-widest text-muted-foreground uppercase mb-4">
-          Kontakt
-        </p>
         <h2 className="font-mono text-4xl md:text-5xl text-foreground mb-12 text-balance">
-          Kontakt a umístění
+          Kontakt
         </h2>
 
         <div className="grid md:grid-cols-2 gap-10 lg:gap-16">

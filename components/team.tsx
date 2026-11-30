@@ -15,10 +15,10 @@ const members: {
 }[] = [
   {
     name: "Hana Růžička",
-    role: "dramaterapeutka · učitelka · lektorka",
+    role: "dramaterapeutka · pedagožka · lektorka · režisérka",
     bio: [
-      "Hana je dramaterapeutka, učitelka, lektorka a divadelnice. Pracuje s dětmi i dospělými, v individuální dramaterapii má zkušenosti především s dětmi a dospívajícími. Věnuje se také práci se skupinami.",
-      "Ve své práci propojuje zkušenosti z alternativního školství, divadelní improvizace a dramaterapie. Využívá metaforu, příběh a tělesné prožívání, podle potřeby také arteterapeutické techniky. Absolvovala výcvik v krizové intervenci. Působí v Praze a okolí.",
+      "Hana působí jako dramaterapeutka, pedagožka, lektorka a divadelní režisérka. Absolvovala dlouhodobý výcvik v dramaterapeutické metodě Developmental Transformations (DvT), dvouletý kurz arteterapie, výcvik v krizové intervenci, Kreativní pedagogiku na DAMU, program celoživotního vzdělávání Andragogika a personální řízení na FF UK a řadu divadelních kurzů. V současnosti studuje sociální a pastorační práci na Evangelické teologické fakultě UK.",
+      "V individuální i skupinové práci s dětmi, dospívajícími a dospělými propojuje dramaterapii, arteterapii a divadelní improvizaci. Prostřednictvím hry a tvořivosti podporuje sebepoznání, rozvoj vztahů a hledání vnitřní rovnováhy. Klientům nabízí bezpečný prostor pro tvořivé zkoumání i odbornou oporu v náročných životních situacích.",
     ],
     contacts: [
       { type: "email", value: "jenik.ruzickova.hana@seznam.cz" },
@@ -46,7 +46,7 @@ const members: {
     role: "dramaterapeutka",
     bio: [
       "Helena vystudovala sociální a pastorační práci na Jaboku a Evangelické teologické fakultě Univerzity Karlovy a absolvovala výcvik v dramaterapeutické metodě Developmental Transformations (DvT) s přesahem do arteterapie.",
-      "Jako dramaterapeutka působila v Jedličkově ústavu a školách, ve ScioŠkole Praha 11 a v Domě tří přání, ve službě Mezipatro zaměřené na podporu dětí. Věnuje se také individuální dramaterapeutické praxi.",
+      "Jako dramaterapeutka působila v Jedličkově ústavu a školách, ve ScioŠkole Praha 11 a v Domě tří přání, ve službě Mezipatro zaměřené na podporu dětí. V současnosti působí také jako sociální pracovnice v sociálně terapeutické dílně a věnuje se individuální dramaterapeutické praxi.",
       "Metoda Vývojové proměny je jí blízká svou svobodou a hravostí. Umožňuje prostřednictvím těla a hry vyjadřovat vědomé i nevědomé prožívání. Helena v ní nachází prostor pro uvolnění, uvědomování i hlubší vnitřní změnu.",
     ],
     offer: "individuální a skupinová dramaterapie pro děti a dospělé",

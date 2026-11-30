@@ -32,10 +32,10 @@ export function Hero() {
           </div>
         </div>
 
-        <div className="lg:col-span-7 relative aspect-[4/3] overflow-hidden rounded-lg">
+        <div className="lg:col-span-7 relative aspect-[16/9] overflow-hidden rounded-lg">
           <Image
-            src="/images/01-hero-hlavni-mistnost.webp"
-            alt="Hlavní místnost PlaySpace5 s velkým šedozeleným kobercem na dřevěné podlaze a okny do zeleného vnitrobloku"
+            src="/images/01-uvod-hlavni-mistnost.webp"
+            alt="Široký pohled do hlavní místnosti PlaySpace5 s velkým šedozeleným kobercem, okny do zeleného vnitrobloku a židlemi"
             fill
             sizes="(min-width: 1024px) 680px, 100vw"
             className="object-cover"

@@ -2,25 +2,25 @@ import Image from "next/image"
 
 const photos = [
   {
-    src: "/images/03-mistnost-polstare-kruh.webp",
+    src: "/images/04-galerie-polstare.webp",
     alt: "Žluté polštáře rozložené do kruhu na koberci v hlavní místnosti",
     caption: "Polštáře rozložené do kruhu na koberci hlavní místnosti",
     position: "object-center",
   },
   {
-    src: "/images/05-vnitroblok-stromy.webp",
+    src: "/images/05-galerie-stromy.webp",
     alt: "Vzrostlé stromy a keře ve vnitrobloku",
     caption: "Vzrostlé stromy ve vnitrobloku",
     position: "object-center",
   },
   {
-    src: "/images/06-vnitroblok-cesta.webp",
+    src: "/images/06-galerie-cesta.webp",
     alt: "Cesta mezi stromy a keři ve vnitrobloku, v pozadí okolní domy",
     caption: "Cesta zeleným vnitroblokem",
     position: "object-center",
   },
   {
-    src: "/images/07-zazemi-kuchynsky-kout.webp",
+    src: "/images/07-galerie-kuchynsky-kout.webp",
     alt: "Kuchyňský kout s umyvadlem, dřevěnými policemi a pokojovými rostlinami",
     caption: "Kuchyňský kout",
     position: "object-top",
